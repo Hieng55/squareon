@@ -73,19 +73,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
   justify-self: end;
-  min-width: 78px;
+  width: 41px;
+  min-width: 41px;
   height: 41px;
-  padding: 0 17px;
+  padding: 0;
   color: var(--color-surface);
   background: var(--color-brand);
-  border-radius: 999px;
-  font-size: 13.5px;
-  font-weight: 500;
-  letter-spacing: 0.08em;
+  border-radius: 50%;
   text-decoration: none;
-  text-transform: uppercase;
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
@@ -130,9 +126,9 @@
   .phone-button {
     grid-column: 3;
     grid-row: 1;
-    min-width: 72px;
+    width: 39px;
+    min-width: 39px;
     height: 39px;
-    padding-inline: 12px;
   }
 
   .menu-toggle {
