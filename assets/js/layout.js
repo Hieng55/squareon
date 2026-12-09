@@ -1,7 +1,4 @@
 import logoUrl from "../../images/logo/logo (6).png";
-import facebookIconUrl from "../../images/icons/facebook.svg";
-import instagramIconUrl from "../../images/icons/instagram.svg";
-import googleIconUrl from "../../images/icons/google.svg";
 
 const googleUrl =
   "https://www.google.com/search?q=Square+One+Nails+and+Spa+36099+Euclid+Ave%2C+Willoughby%2C+OH+44094";
@@ -41,9 +38,9 @@ function footerTemplate() {
           <a href="index.html" aria-label="Square One Nails and Spa home"><img src="${logoUrl}" alt="Square One Nails and Spa" width="686" height="456" /></a>
           <p>Modern nail artistry and relaxing spa care in Willoughby, Ohio. Beautiful details, thoughtful service, and time made just for you.</p>
           <div class="site-footer__socials" aria-label="Square One social links">
-            <a href="https://www.facebook.com/SquareOneWilloughby/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Facebook"><img src="${facebookIconUrl}" alt="" width="18" height="18" /></a>
-            <a href="https://www.instagram.com/squareonenailsandspa/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Instagram"><img src="${instagramIconUrl}" alt="" width="18" height="18" /></a>
-            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Google"><img src="${googleIconUrl}" alt="" width="18" height="18" /></a>
+            <a href="https://www.facebook.com/SquareOneWilloughby/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a6 6 0 0 0-6 6v2H5v4h3v8h4v-8h3l1-4h-4v-2a2 2 0 0 1 2-2Z" /></svg></a>
+            <a href="https://www.instagram.com/squareonenailsandspa/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle class="social-icon__dot" cx="17.5" cy="6.5" r="1" /></svg></a>
+            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.35 11.1h-9.18v3.71h5.28c-.48 2.36-2.49 3.71-5.28 3.71a6.52 6.52 0 1 1 0-13.04c1.41 0 2.68.5 3.68 1.32l2.79-2.79A10.59 10.59 0 0 0 12.17 1.5C6.3 1.5 1.5 6.29 1.5 12.17s4.8 10.67 10.67 10.67c6.17 0 10.23-4.34 10.23-10.45 0-.44-.05-.87-.12-1.29Z" /></svg></a>
           </div>
         </div>
         <nav class="footer-card footer-links" aria-label="Footer navigation">

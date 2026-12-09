@@ -100,10 +100,22 @@
   transform: translateY(-2px);
 }
 
-.site-footer__socials img {
+.site-footer__socials svg {
   width: 18px;
   height: 18px;
-  object-fit: contain;
+  color: var(--color-brand);
+  fill: currentColor;
+}
+
+.site-footer__socials svg rect,
+.site-footer__socials svg circle:not(.social-icon__dot) {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.site-footer__socials .social-icon__dot {
+  fill: currentColor;
 }
 
 .footer-card {
