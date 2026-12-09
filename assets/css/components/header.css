@@ -73,12 +73,17 @@
   display: grid;
   place-items: center;
   justify-self: end;
-  width: 41px;
+  min-width: 78px;
   height: 41px;
+  padding: 0 17px;
   color: var(--color-surface);
   background: var(--color-brand);
-  border-radius: 50%;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   text-decoration: none;
+  text-transform: uppercase;
   transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
@@ -86,16 +91,6 @@
 .phone-button:focus-visible {
   background: var(--color-brand-dark);
   transform: translateY(-2px);
-}
-
-.phone-button svg {
-  width: 19px;
-  height: 19px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.45;
 }
 
 .menu-toggle {
@@ -108,7 +103,7 @@
   }
 
   .site-header {
-    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    grid-template-columns: 78px minmax(0, 1fr) 78px;
     min-height: var(--header-height);
   }
 
@@ -123,8 +118,9 @@
   .phone-button {
     grid-column: 3;
     grid-row: 1;
-    width: 39px;
+    min-width: 72px;
     height: 39px;
+    padding-inline: 12px;
   }
 
   .menu-toggle {
