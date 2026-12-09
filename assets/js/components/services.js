@@ -12,7 +12,7 @@ export function initServices(root = document) {
   let activeCategory = "all";
 
   const applyFilters = () => {
-    const query = search.value.trim().toLowerCase();
+    const query = search?.value.trim().toLowerCase() ?? "";
     let visibleCount = 0;
 
     cards.forEach((card) => {
@@ -37,5 +37,5 @@ export function initServices(root = document) {
     });
   });
 
-  search.addEventListener("input", applyFilters);
+  search?.addEventListener("input", applyFilters);
 }
