@@ -1,3 +1,8 @@
+import logoUrl from "../../images/logo/logo (6).png";
+import facebookIconUrl from "../../images/icons/facebook.svg";
+import instagramIconUrl from "../../images/icons/instagram.svg";
+import googleIconUrl from "../../images/icons/google.svg";
+
 const googleUrl =
   "https://www.google.com/search?q=Square+One+Nails+and+Spa+36099+Euclid+Ave%2C+Willoughby%2C+OH+44094";
 const directionsUrl =
@@ -7,7 +12,7 @@ function headerTemplate() {
   return `
     <header class="site-header" id="top">
       <a class="brand" href="index.html" aria-label="Square One Nails and Spa home">
-        <img src="images/logo/logo%20(6).png" alt="Square One Nails and Spa" width="686" height="456" />
+        <img src="${logoUrl}" alt="Square One Nails and Spa" width="686" height="456" />
       </a>
       <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
         <morph-icon id="menu-icon" icon="M4 6h16M4 12h16M4 18h16" size="20" color="#ffffff" aria-hidden="true">
@@ -33,12 +38,12 @@ function footerTemplate() {
       <span class="site-footer__watermark" aria-hidden="true">Square One</span>
       <div class="site-footer__content">
         <div class="site-footer__brand">
-          <a href="index.html" aria-label="Square One Nails and Spa home"><img src="images/logo/logo%20(6).png" alt="Square One Nails and Spa" width="686" height="456" /></a>
+          <a href="index.html" aria-label="Square One Nails and Spa home"><img src="${logoUrl}" alt="Square One Nails and Spa" width="686" height="456" /></a>
           <p>Modern nail artistry and relaxing spa care in Willoughby, Ohio. Beautiful details, thoughtful service, and time made just for you.</p>
           <div class="site-footer__socials" aria-label="Square One social links">
-            <a href="https://www.facebook.com/SquareOneWilloughby/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Facebook"><img src="images/icons/facebook.svg" alt="" width="18" height="18" /></a>
-            <a href="https://www.instagram.com/squareonenailsandspa/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Instagram"><img src="images/icons/instagram.svg" alt="" width="18" height="18" /></a>
-            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Google"><img src="images/icons/google.svg" alt="" width="18" height="18" /></a>
+            <a href="https://www.facebook.com/SquareOneWilloughby/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Facebook"><img src="${facebookIconUrl}" alt="" width="18" height="18" /></a>
+            <a href="https://www.instagram.com/squareonenailsandspa/" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Instagram"><img src="${instagramIconUrl}" alt="" width="18" height="18" /></a>
+            <a href="${googleUrl}" target="_blank" rel="noopener noreferrer" aria-label="Square One Nails and Spa on Google"><img src="${googleIconUrl}" alt="" width="18" height="18" /></a>
           </div>
         </div>
         <nav class="footer-card footer-links" aria-label="Footer navigation">
