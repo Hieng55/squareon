@@ -1,0 +1,70 @@
+:root {
+  --color-brand: #b6787f;
+  --color-brand-dark: #9f626a;
+  --color-canvas: #faf8f7;
+  --color-surface: #ffffff;
+  --color-text: #2b2929;
+  --color-border: #eee8e7;
+  --font-body: "Jost", Arial, sans-serif;
+  --font-display: "Forum", Georgia, serif;
+  --header-height: 88px;
+  --content-gutter: clamp(18px, 3vw, 40px);
+  --transition-fast: 180ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--color-text);
+  background: var(--color-canvas);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-dark);
+  outline-offset: 3px;
+}
+
+main {
+  min-height: calc(100vh - var(--header-height));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

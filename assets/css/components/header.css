@@ -1,0 +1,199 @@
+.site-header {
+  position: relative;
+  z-index: 1000;
+  display: grid;
+  grid-template-columns: 210px 1fr 210px;
+  align-items: center;
+  width: 100%;
+  min-height: var(--header-height);
+  padding: 0 var(--content-gutter);
+  background: rgb(255 255 255 / 98%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  width: 132px;
+  height: 68px;
+}
+
+.brand img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 3vw, 50px);
+}
+
+.main-nav a {
+  position: relative;
+  padding: 34px 0 31px;
+  color: var(--color-brand-dark);
+  font-size: 14px;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color var(--transition-fast);
+}
+
+.main-nav a::after {
+  position: absolute;
+  right: 0;
+  bottom: 24px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  content: "";
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.main-nav a.active {
+  color: var(--color-brand);
+}
+
+.main-nav a:hover::after,
+.main-nav a:focus-visible::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.phone-button {
+  display: grid;
+  place-items: center;
+  justify-self: end;
+  width: 41px;
+  height: 41px;
+  color: var(--color-surface);
+  background: var(--color-brand);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.phone-button:hover,
+.phone-button:focus-visible {
+  background: var(--color-brand-dark);
+  transform: translateY(-2px);
+}
+
+.phone-button svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.45;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --header-height: 76px;
+  }
+
+  .site-header {
+    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    min-height: var(--header-height);
+  }
+
+  .brand {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    width: 108px;
+    height: 60px;
+  }
+
+  .phone-button {
+    grid-column: 3;
+    grid-row: 1;
+    width: 39px;
+    height: 39px;
+  }
+
+  .menu-toggle {
+    display: grid;
+    grid-column: 1;
+    grid-row: 1;
+    place-items: center;
+    justify-self: start;
+    width: 33px;
+    height: 37px;
+    padding: 0;
+    color: var(--color-surface);
+    background: var(--color-brand);
+    border: 0;
+    cursor: pointer;
+  }
+
+  .menu-toggle morph-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    color: inherit;
+  }
+
+  .menu-toggle morph-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.6;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: grid;
+    gap: 0;
+    align-items: stretch;
+    justify-content: stretch;
+    justify-items: start;
+    padding: 14px 24px 22px;
+    background: var(--color-surface);
+    border-top: 1px solid #f3eded;
+    box-shadow: 0 14px 28px rgb(72 47 49 / 10%);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity var(--transition-fast), transform var(--transition-fast);
+  }
+
+  .main-nav.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .main-nav a {
+    width: 100%;
+    padding: 15px 0;
+    font-size: 16px;
+    line-height: 1.25;
+    text-align: left;
+  }
+
+  .main-nav a::after {
+    display: none;
+  }
+}
