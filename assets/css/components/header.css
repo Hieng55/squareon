@@ -70,8 +70,10 @@
 }
 
 .phone-button {
-  display: grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
   justify-self: end;
   min-width: 78px;
   height: 41px;
@@ -85,6 +87,16 @@
   text-decoration: none;
   text-transform: uppercase;
   transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.phone-button svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .phone-button:hover,
