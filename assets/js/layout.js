@@ -2,8 +2,7 @@ import logoUrl from "../../images/logo/logo (6).png";
 
 const googleUrl =
   "https://www.google.com/search?q=Square+One+Nails+and+Spa+36099+Euclid+Ave%2C+Willoughby%2C+OH+44094";
-const directionsUrl =
-  "https://www.google.com/maps/search/?api=1&query=36099%20Euclid%20Ave%2C%20Willoughby%2C%20OH%2044094";
+const directionsUrl = "https://maps.app.goo.gl/WsUrjWoHWqFLRTC77";
 
 function headerTemplate() {
   return `
