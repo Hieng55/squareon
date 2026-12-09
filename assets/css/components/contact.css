@@ -313,6 +313,7 @@
 }
 
 .contact-card--phone p,
+.contact-card--phone h2,
 .contact-card--phone h3 {
   color: var(--color-surface);
 }
